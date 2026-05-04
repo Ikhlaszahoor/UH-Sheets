@@ -22,7 +22,7 @@ A native iOS spreadsheet app by **THE UNITED HIGHES** — built with SwiftUI and
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/UHSheets.git
+git clone https://github.com/Ikhlaszahoor/UHSheets.git
 cd UHSheets
 open UHSheets.xcodeproj
 ```
